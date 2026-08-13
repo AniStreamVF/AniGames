@@ -1,0 +1,30 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\bin\Debug\net8.0\AniGames.Data.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\bin\Debug\net8.0\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\bin\Debug\net8.0\AniGames.Data.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\bin\Debug\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\bin\Debug\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.2E5F49B4.Up2Date
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\refint\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Data\obj\Debug\net8.0\ref\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\bin\Debug\net8.0\AniGames.Data.deps.json
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\bin\Debug\net8.0\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\bin\Debug\net8.0\AniGames.Data.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\bin\Debug\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\bin\Debug\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.2E5F49B4.Up2Date
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\refint\AniGames.Data.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\AniGames.Data.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Data\obj\Debug\net8.0\ref\AniGames.Data.dll

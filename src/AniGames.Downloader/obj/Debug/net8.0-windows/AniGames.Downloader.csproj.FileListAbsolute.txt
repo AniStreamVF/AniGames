@@ -1,0 +1,30 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Downloader.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Downloader.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.1D0D3F2C.Up2Date
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\refint\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Downloader\obj\Debug\net8.0-windows\ref\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Downloader.deps.json
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Downloader.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\bin\Debug\net8.0-windows\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.1D0D3F2C.Up2Date
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\refint\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\AniGames.Downloader.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Downloader\obj\Debug\net8.0-windows\ref\AniGames.Downloader.dll

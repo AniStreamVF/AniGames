@@ -1,0 +1,37 @@
+<Window x:Class="AniGames.App.SwitchGameWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AniGames"
+        WindowStyle="None" ResizeMode="NoResize"
+        Background="Black"
+        WindowStartupLocation="CenterScreen"
+        ShowInTaskbar="False"
+        SnapsToDevicePixels="True"
+        UseLayoutRounding="True"
+        WindowState="Maximized"
+        Topmost="True">
+    <Grid x:Name="GameSurface" Background="Black">
+        <!-- La fenêtre du jeu (processus enfant) est épinglée ici par reparenting. -->
+        <Border BorderBrush="#FFFFFFFF" BorderThickness="2">
+            <Grid x:Name="EmbedSlot"/>
+        </Border>
+
+        <!-- Overlay de chargement -->
+        <Grid x:Name="LoadingOverlay" Background="#FF000000">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock x:Name="LoadingTitle" Text="Launching game..." FontSize="36" FontWeight="Bold"
+                           Foreground="White" HorizontalAlignment="Center" Margin="0,0,0,16"/>
+                <TextBlock x:Name="LoadingSub" Text="Starting engine..." FontSize="18"
+                           Foreground="#FF888888" HorizontalAlignment="Center" TextWrapping="Wrap"
+                           MaxWidth="800" TextAlignment="Center"/>
+                <ProgressBar x:Name="LoadingBar" Width="300" Height="4" Margin="0,24,0,0"
+                             IsIndeterminate="True" Foreground="#FF00D16B" Background="#FF333333"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Grille graduée de diagnostic (uniquement si ANIGAMES_DEBUG_GRID=1) -->
+        <Viewbox x:Name="DebugGrid" Visibility="Collapsed" IsHitTestVisible="False" Stretch="Fill">
+            <Canvas x:Name="DebugGridCanvas" Width="100" Height="100" Background="#55000000"/>
+        </Viewbox>
+    </Grid>
+</Window>

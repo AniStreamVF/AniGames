@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+        
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>AniGames.App</RootNamespace>
+    <AssemblyName>AniGames.App</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+<ItemGroup>
+    <ProjectReference Include="..\AniGames.Core\AniGames.Core.csproj" />
+    <ProjectReference Include="..\AniGames.Emulators\AniGames.Emulators.csproj" />
+    <ProjectReference Include="..\AniGames.WiiU\AniGames.WiiU.csproj" />
+    <ProjectReference Include="..\AniGames.Data\AniGames.Data.csproj" />
+    <ProjectReference Include="..\AniGames.Downloader\AniGames.Downloader.csproj" />
+    <ProjectReference Include="..\AniGames.Switch\AniGames.Switch.csproj" />
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="8.0.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Ryujinx.Input : enums utilisées par la fenêtre de jeu Switch (déjà copiée via AniGames.Emulators). -->
+    <Reference Include="Ryujinx.Input">
+      <HintPath>..\..\lib\Ryujinx\Ryujinx.Input.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\tools\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>tools\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </Content>
+  </ItemGroup>
+</Project>

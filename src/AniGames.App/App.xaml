@@ -1,0 +1,164 @@
+<Application x:Class="AniGames.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:AniGames.App"
+             xmlns:vm="clr-namespace:AniGames.App.ViewModels"
+             xmlns:views="clr-namespace:AniGames.App.Views"
+             xmlns:conv="clr-namespace:AniGames.App.Converters"
+             xmlns:svc="clr-namespace:AniGames.App.Services"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="DesignSystem/Colors.xaml" />
+                <ResourceDictionary Source="DesignSystem/Typography.xaml" />
+                <ResourceDictionary Source="DesignSystem/Controls.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- DataTemplates pour mapper ViewModels → Views -->
+            <DataTemplate DataType="{x:Type vm:HomeViewModel}">
+                <views:HomeView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:LibraryViewModel}">
+                <views:LibraryView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ShopViewModel}">
+                <views:ShopView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:SettingsViewModel}">
+                <views:SettingsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ProfileViewModel}">
+                <views:ProfileView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:MediaViewModel}">
+                <views:MediaView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ControllersViewModel}">
+                <views:ControllersView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:GameDetailViewModel}">
+                <views:GameDetailView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:AccountSetupViewModel}">
+                <views:AccountSetupView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:QuickSettingsViewModel}">
+                <views:QuickSettingsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:InGameOverlayViewModel}">
+                <views:InGameOverlayView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:OobeViewModel}">
+                <views:OobeView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:DownloadViewModel}">
+                <views:DownloadView />
+            </DataTemplate>
+
+            <!-- Convertisseurs -->
+            <conv:BoolToVisibilityConverter x:Key="BoolToVis" />
+            <conv:BoolToVisibilityConverter x:Key="InvBoolToVis" Invert="True" />
+            <conv:InverseBoolConverter x:Key="InvBool" />
+            <conv:PercentToFractionConverter x:Key="PercentToFraction" />
+            <conv:SliderFractionConverter x:Key="SliderFraction" />
+            <conv:CoverColorConverter x:Key="CoverColorConverter" />
+            <conv:BatteryBarWidthConverter x:Key="BatteryBarWidthConverter" />
+            <conv:StateBrushConverter x:Key="StateBrushConverter" />
+            <conv:IsDownloadingConverter x:Key="IsDownloadingConverter"/>
+            <conv:IsPausedConverter x:Key="IsPausedConverter"/>
+            <conv:StringEmptyToVisibilityConverter x:Key="StringEmptyToVisibilityConverter"/>
+            <conv:PagePlusOneConverter x:Key="PagePlusOneConverter"/>
+            <conv:NullToVisibilityConverter x:Key="NullToVis"/>
+            <conv:OnlineStatusColorConverter x:Key="OnlineStatusColorConverter"/>
+            <conv:ProgressWidthConverter x:Key="ProgressWidthConverter"/>
+
+            <!-- Bouton icône du dock Switch (global à toutes les pages) -->
+            <Style x:Key="SwitchNavBtn" TargetType="Button">
+                <Setter Property="Background" Value="Transparent" />
+                <Setter Property="BorderThickness" Value="0" />
+                <Setter Property="Width" Value="130" />
+                <Setter Property="Height" Value="136" />
+                <Setter Property="Cursor" Value="Hand" />
+                <Setter Property="HorizontalContentAlignment" Value="Center" />
+                <Setter Property="VerticalContentAlignment" Value="Center" />
+                <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+                <Setter Property="svc:FocusService.IsFocusable" Value="True" />
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="Bg" Background="Transparent" CornerRadius="18" Padding="0"
+                                    RenderTransformOrigin="0.5,0.5">
+                                <Border.RenderTransform>
+                                    <ScaleTransform x:Name="Sc" />
+                                </Border.RenderTransform>
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="Sc" Storyboard.TargetProperty="ScaleX" To="1.05" Duration="0:0:0.15" />
+                                                <DoubleAnimation Storyboard.TargetName="Sc" Storyboard.TargetProperty="ScaleY" To="1.05" Duration="0:0:0.15" />
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="Sc" Storyboard.TargetProperty="ScaleX" To="1" Duration="0:0:0.15" />
+                                                <DoubleAnimation Storyboard.TargetName="Sc" Storyboard.TargetProperty="ScaleY" To="1" Duration="0:0:0.15" />
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <!-- Pilule RadioButton (filtres région) : sélection = inversion totale -->
+            <Style x:Key="SpinnerPill" TargetType="RadioButton">
+                <Setter Property="Background" Value="{StaticResource SurfaceBrush}" />
+                <Setter Property="Foreground" Value="{StaticResource TextPrimaryBrush}" />
+                <Setter Property="BorderBrush" Value="{StaticResource BorderBrushColor}" />
+                <Setter Property="BorderThickness" Value="1.5" />
+                <Setter Property="Padding" Value="26,0" />
+                <Setter Property="Height" Value="50" />
+                <Setter Property="Cursor" Value="Hand" />
+                <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="RadioButton">
+                            <Border x:Name="Root" CornerRadius="25"
+                                    Background="{TemplateBinding Background}"
+                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                    BorderThickness="{TemplateBinding BorderThickness}">
+                                <ContentPresenter Margin="{TemplateBinding Padding}"
+                                                  HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsKeyboardFocused" Value="True">
+                                    <Setter TargetName="Root" Property="BorderBrush" Value="{StaticResource AccentBrush}" />
+                                    <Setter TargetName="Root" Property="BorderThickness" Value="2.5" />
+                                    <Setter TargetName="Root" Property="Background" Value="#14FFFFFF" />
+                                </Trigger>
+                                <Trigger Property="IsChecked" Value="True">
+                                    <Setter TargetName="Root" Property="Background" Value="{StaticResource AccentBrush}" />
+                                    <Setter TargetName="Root" Property="BorderBrush" Value="{StaticResource AccentBrush}" />
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Style.Triggers>
+                    <Trigger Property="IsChecked" Value="True">
+                        <Setter Property="Foreground" Value="{StaticResource OnAccentBrush}" />
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

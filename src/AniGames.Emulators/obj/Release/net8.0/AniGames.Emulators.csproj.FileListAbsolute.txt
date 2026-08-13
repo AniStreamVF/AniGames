@@ -1,0 +1,150 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Emulators.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Emulators.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.DE751809.Up2Date
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\refint\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\obj\Release\net8.0\ref\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.BizInvoke.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Common.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Emulation.Common.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Emulation.Cores.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Emulation.DiscSystem.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\FlatBuffers.GenOutput.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Google.FlatBuffers.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\ISOParser.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\SDL2-CS.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Virtu.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Newtonsoft.Json.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.Bcl.HashCode.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.Bcl.Numerics.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\CommunityToolkit.HighPerformance.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\SDL2.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\ARMeilleure.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\CommandLine.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Concentus.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\LibHac.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\MsgPack.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\NetCoreServer.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\OpenTK.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\OpenTK.Graphics.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\OpenTK.Mathematics.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Audio.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Common.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Cpu.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Device.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.GAL.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Gpu.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Host1x.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Nvdec.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Nvdec.FFmpeg.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Nvdec.Vp9.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.OpenGL.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Shader.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Texture.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Vic.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Video.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Vulkan.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.HLE.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Horizon.Common.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Horizon.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Input.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Memory.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\shaderc.net.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Vulkan.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Vulkan.Extensions.EXT.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Vulkan.Extensions.KHR.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Spv.Generator.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\SkiaSharp.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\System.IO.Hashing.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\SDL2.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Emulators.deps.json
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Emulators.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\ARMeilleure.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.BizInvoke.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Common.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Emulation.Common.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Emulation.Cores.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\BizHawk.Emulation.DiscSystem.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\CommandLine.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Concentus.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\FlatBuffers.GenOutput.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Google.FlatBuffers.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\ISOParser.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\LibHac.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\MsgPack.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\NetCoreServer.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\OpenTK.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\OpenTK.Graphics.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\OpenTK.Mathematics.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Audio.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Common.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Cpu.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Device.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.GAL.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Gpu.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Host1x.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Nvdec.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Nvdec.FFmpeg.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Nvdec.Vp9.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.OpenGL.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Shader.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Texture.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Vic.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Video.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Graphics.Vulkan.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.HLE.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Horizon.Common.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Horizon.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Input.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Ryujinx.Memory.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\SDL2-CS.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\shaderc.net.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Vulkan.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Vulkan.Extensions.EXT.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Silk.NET.Vulkan.Extensions.KHR.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Spv.Generator.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Virtu.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Newtonsoft.Json.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.Bcl.HashCode.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.Bcl.Numerics.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\CommunityToolkit.HighPerformance.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\SkiaSharp.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\System.IO.Hashing.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\bin\Release\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.DE751809.Up2Date
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\refint\AniGames.Emulators.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\AniGames.Emulators.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Emulators\obj\Release\net8.0\ref\AniGames.Emulators.dll

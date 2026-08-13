@@ -1,0 +1,71 @@
+<UserControl x:Class="AniGames.App.Views.StorageView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="Transparent">
+    
+    <Grid>
+        <StackPanel Margin="60">
+            <TextBlock Text="STOCKAGE" FontSize="48" FontWeight="Bold" 
+                       Foreground="White" Margin="0,0,0,40" />
+            
+            <!-- Storage Summary -->
+            <Border Background="#1E1E24" CornerRadius="16" Padding="40" Margin="0,0,0,30">
+                <StackPanel>
+                    <Grid Margin="0,0,0,20">
+                        <TextBlock Text="Total Space" FontSize="20" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.TotalSpaceGB}" FontSize="32" FontWeight="Bold" 
+                                   Foreground="White" HorizontalAlignment="Right" />
+                    </Grid>
+                    <Grid Margin="0,0,0,20">
+                        <TextBlock Text="Used Space" FontSize="20" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.UsedSpaceGB}" FontSize="32" FontWeight="Bold" 
+                                   Foreground="#FF6B6B" HorizontalAlignment="Right" />
+                    </Grid>
+                    <Grid>
+                        <TextBlock Text="Free Space" FontSize="20" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.FreeSpaceGB}" FontSize="32" FontWeight="Bold" 
+                                   Foreground="#4ECDC4" HorizontalAlignment="Right" />
+                    </Grid>
+                </StackPanel>
+            </Border>
+            
+            <!-- Storage Breakdown -->
+            <Border Background="#1E1E24" CornerRadius="16" Padding="40" Margin="0,0,0,30">
+                <StackPanel>
+                    <TextBlock Text="Usage Details" FontSize="24" FontWeight="Bold" 
+                               Foreground="White" Margin="0,0,0,20" />
+                    
+                    <Grid Margin="0,0,0,15">
+                        <TextBlock Text="Games" FontSize="18" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.GamesSizeGB}" FontSize="24" FontWeight="Bold" 
+                                   Foreground="White" HorizontalAlignment="Right" />
+                    </Grid>
+                    <Grid Margin="0,0,0,15">
+                        <TextBlock Text="Saves" FontSize="18" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.SavesSizeGB}" FontSize="24" FontWeight="Bold" 
+                                   Foreground="White" HorizontalAlignment="Right" />
+                    </Grid>
+                    <Grid Margin="0,0,0,15">
+                        <TextBlock Text="Screenshots" FontSize="18" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.ScreenshotsSizeGB}" FontSize="24" FontWeight="Bold" 
+                                   Foreground="White" HorizontalAlignment="Right" />
+                    </Grid>
+                    <Grid>
+                        <TextBlock Text="Downloads" FontSize="18" Foreground="#888" />
+                        <TextBlock Text="{Binding StorageInfo.DownloadsSizeGB}" FontSize="24" FontWeight="Bold" 
+                                   Foreground="White" HorizontalAlignment="Right" />
+                    </Grid>
+                </StackPanel>
+            </Border>
+            
+            <!-- Action Buttons -->
+            <Button Command="{Binding RefreshCommand}" Width="200" Height="50" 
+                    Background="#6C8CFF" Foreground="White" FontSize="18" FontWeight="Bold"
+                    Content="Refresh" Margin="0,0,0,15" HorizontalAlignment="Left" />
+            
+            <Button Command="{Binding ClearCacheCommand}" Width="200" Height="50" 
+                    Background="#FF6B6B" Foreground="White" FontSize="18" FontWeight="Bold"
+                    Content="Clear Cache" HorizontalAlignment="Left" />
+        </StackPanel>
+    </Grid>
+</UserControl>

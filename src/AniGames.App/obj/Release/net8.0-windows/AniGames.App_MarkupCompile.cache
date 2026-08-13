@@ -1,0 +1,20 @@
+﻿AniGames.App
+
+
+winexe
+C#
+.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.App\obj\Release\net8.0-windows\
+AniGames.App
+none
+false
+TRACE;RELEASE;NET;NET8_0;NETCOREAPP
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.App\App.xaml
+38155570198
+8859-179059550
+85-1965231017
+238394745130
+BizHawkGameWindow.xaml;BootWindow.xaml;CemuEmbedWindow.xaml;Controls\AniCircleButton.xaml;Controls\AniConsoleTile.xaml;Controls\AniGameCard.xaml;Controls\AniGamepadHints.xaml;Controls\AniGameTile.xaml;Controls\AniNavItem.xaml;Controls\AniSettingRow.xaml;Controls\AniVirtualKeyboard.xaml;Controls\EmulatorSurface.xaml;Controls\GameLaunchingOverlay.xaml;DesignSystem\Colors.xaml;DesignSystem\Controls.xaml;DesignSystem\Typography.xaml;Lime3DSEmbedWindow.xaml;MainWindow.xaml;SwitchGameWindow.xaml;Views\AccountSetupView.xaml;Views\BootScreen.xaml;Views\ControllersView.xaml;Views\DownloadView.xaml;Views\GameDetailView.xaml;Views\GameLaunchOverlay.xaml;Views\HomeMenuView.xaml;Views\HomeView.xaml;Views\InGameOverlayView.xaml;Views\LibraryView.xaml;Views\MediaView.xaml;Views\OobeView.xaml;Views\ProfileView.xaml;Views\QuickResumeView.xaml;Views\QuickSettingsView.xaml;Views\SettingsView.xaml;Views\ShopView.xaml;Views\StorageView.xaml;Views\ThemeSelectorView.xaml;
+
+False
+

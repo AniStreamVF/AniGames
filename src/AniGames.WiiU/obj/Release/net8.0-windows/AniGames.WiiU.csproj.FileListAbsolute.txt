@@ -1,0 +1,24 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\bin\Release\net8.0-windows\AniGames.WiiU.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\bin\Release\net8.0-windows\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\bin\Release\net8.0-windows\AniGames.WiiU.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\refint\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.WiiU\obj\Release\net8.0-windows\ref\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\bin\Release\net8.0-windows\AniGames.WiiU.deps.json
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\bin\Release\net8.0-windows\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\bin\Release\net8.0-windows\AniGames.WiiU.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\refint\AniGames.WiiU.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\AniGames.WiiU.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.WiiU\obj\Release\net8.0-windows\ref\AniGames.WiiU.dll

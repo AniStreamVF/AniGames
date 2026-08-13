@@ -1,0 +1,152 @@
+﻿<Window x:Class="AniGames.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:ctl="clr-namespace:AniGames.App.Controls"
+        xmlns:vw="clr-namespace:AniGames.App.ViewModels"
+        xmlns:svc="clr-namespace:AniGames.App.Services"
+        xmlns:local="clr-namespace:AniGames.App.Views"
+        mc:Ignorable="d"
+        Title="AniGames"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Background="{StaticResource BackgroundBrush}"
+        WindowStartupLocation="CenterScreen"
+        ShowInTaskbar="True"
+        SnapsToDevicePixels="True"
+        UseLayoutRounding="True"
+        d:DataContext="{d:DesignInstance Type=vw:MainViewModel}">
+
+    <Grid x:Name="RootGrid" Background="{StaticResource BackgroundGradientBrush}">
+        <Viewbox Stretch="UniformToFill">
+            <Grid Width="1920" Height="1080" x:Name="CanvasGrid">
+
+                <Grid.RowDefinitions>
+                    <!-- Rangée du contenu (pages + overlays) -->
+                    <RowDefinition Height="*" />
+                    <!-- Rangée fixe des raccourcis manette (tout en bas, ne gêne aucune page) -->
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <!-- Vignette de fond -->
+                <Border Grid.Row="0" Panel.ZIndex="0" IsHitTestVisible="False">
+                    <Border.Background>
+                        <StaticResource ResourceKey="VignetteBrush" />
+                    </Border.Background>
+                </Border>
+
+                <!-- CONTENU COURANT -->
+                <ContentControl Grid.Row="0" Content="{Binding CurrentPage}"
+                                HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+                                x:Name="PageHost" />
+
+                <!-- CENTRE RAPIDE (overlay) -->
+                <Grid Grid.Row="0" x:Name="QuickSystemLayer" Visibility="Collapsed" IsHitTestVisible="False" Panel.ZIndex="20">
+                    <Border Background="{StaticResource ScrimBrush}" />
+                    <Border HorizontalAlignment="Right" Width="600" BorderBrush="#33FFFFFF" BorderThickness="1,0,0,0"
+                            CornerRadius="24,0,0,24" Margin="0,24,0,24">
+                        <Border.Background>
+                            <SolidColorBrush Color="#F01E2026" />
+                        </Border.Background>
+                        <ContentControl Content="{Binding QuickSettings}" Margin="34,30,34,34"
+                                        RenderTransformOrigin="0.5,0.5">
+                            <ContentControl.RenderTransform>
+                                <TranslateTransform x:Name="QuickSystemTranslate" X="0" />
+                            </ContentControl.RenderTransform>
+                        </ContentControl>
+                    </Border>
+                </Grid>
+
+                <!-- OVERLAY JEU -->
+                <Grid Grid.Row="0" x:Name="GameOverlayLayer" Visibility="Collapsed" IsHitTestVisible="False">
+                    <ContentControl Content="{Binding InGameOverlay}" />
+                </Grid>
+
+                <!-- HOME MENU (panneau lateral flottant) -->
+                <Grid Grid.Row="0" x:Name="HomeMenuLayer" Visibility="Collapsed" IsHitTestVisible="False" Panel.ZIndex="25">
+                    <Border Background="#88000000"/>
+                    <Border HorizontalAlignment="Right" VerticalAlignment="Stretch">
+                        <ContentControl Content="{Binding HomeMenu}" Margin="0,24,0,24">
+                            <ContentControl.RenderTransform>
+                                <TranslateTransform x:Name="HomeMenuTranslate" X="400" />
+                            </ContentControl.RenderTransform>
+                        </ContentControl>
+                    </Border>
+                </Grid>
+
+                <!-- LOADING SCREEN LANCEMENT JEU -->
+                <Grid Grid.Row="0" x:Name="LaunchOverlayLayer" Visibility="Collapsed" Panel.ZIndex="40">
+                    <local:GameLaunchOverlay x:Name="LaunchOverlay" />
+                </Grid>
+
+                <!-- OOBE : assistante de premier démarrage (au-dessus de tout) -->
+                <Grid Grid.Row="0" x:Name="OobeLayer" Visibility="{Binding OobeActive, Converter={StaticResource BoolToVis}}"
+                      Panel.ZIndex="45">
+                    <ContentControl Content="{Binding Oobe}" />
+                    <!-- Voile noir pour le fondu de sortie -->
+                    <Border x:Name="OobeFade" Background="#000000" Opacity="0"
+                            IsHitTestVisible="False" Panel.ZIndex="2" />
+                </Grid>
+
+                <!-- CLAVIER VIRTUEL (manette) -->
+                <Grid Grid.Row="0" x:Name="KeyboardLayer" Visibility="Collapsed" IsHitTestVisible="False" Panel.ZIndex="47">
+                    <Border Background="#88000000" />
+                    <ctl:AniVirtualKeyboard x:Name="KeyboardHost" />
+                </Grid>
+
+                <!-- BARRE DE RACCOURCIS MANETTE : rangée fixe tout en bas, sous le contenu -->
+                <Border Grid.Row="1" Background="#F00A0A0E"
+                        BorderBrush="#2E2E33" BorderThickness="0,1,0,0"
+                        Panel.ZIndex="48" IsHitTestVisible="False">
+                    <ctl:AniGamepadHints HorizontalAlignment="Center" Margin="0,14,0,16" />
+                </Border>
+            </Grid>
+        </Viewbox>
+
+        <!-- Jauge de luminosité : assombrit réellement l'écran -->
+        <Border Panel.ZIndex="50" IsHitTestVisible="False"
+                Opacity="{Binding OverlayOpacity, Source={x:Static svc:AppServices.Ui}}">
+            <Border.Background>
+                <SolidColorBrush Color="#000000" />
+            </Border.Background>
+        </Border>
+
+        <!-- ÉCRAN DE VEILLE (au-dessus de tout, y compris la luminosité) -->
+        <Grid x:Name="SleepLayer" Visibility="Collapsed" IsHitTestVisible="False"
+              Panel.ZIndex="60" Background="#000000">
+            <Viewbox Stretch="UniformToFill">
+                <Grid Width="1920" Height="1080" Background="#000000">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock FontFamily="{StaticResource DisplayFont}" FontSize="150" FontWeight="SemiBold"
+                                       Foreground="#F5F5F5" VerticalAlignment="Center">
+                                <Run Text="{Binding DataContext.TimeHours, RelativeSource={RelativeSource AncestorType=Window}}" />
+                                <Run Text=":" />
+                                <Run Text="{Binding DataContext.TimeMinutes, RelativeSource={RelativeSource AncestorType=Window}}" />
+                            </TextBlock>
+                            <TextBlock Text="{Binding DataContext.TimeAmPm, RelativeSource={RelativeSource AncestorType=Window}}"
+                                       FontFamily="{StaticResource DisplayFont}" FontSize="44" FontWeight="Normal"
+                                       Foreground="#F5F5F5" VerticalAlignment="Top" Margin="14,22,0,0" />
+                        </StackPanel>
+                        <Border Width="520" Height="3" CornerRadius="1.5" Background="#3A3A3E"
+                                Margin="0,34,0,0" HorizontalAlignment="Center" />
+                        <TextBlock Text="TAP TO WAKE"
+                                   FontFamily="{StaticResource DisplayFont}" FontSize="26" FontWeight="SemiBold"
+                                   Foreground="#A0A0A8" HorizontalAlignment="Center" Margin="0,30,0,0" />
+                    </StackPanel>
+                </Grid>
+            </Viewbox>
+            <Button Command="{Binding WakeCommand}" Background="Transparent" BorderThickness="0"
+                    Cursor="Hand" FocusVisualStyle="{x:Null}"
+                    svc:FocusService.IsFocusable="True"
+                    svc:FocusService.IsDefault="True">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" />
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </Grid>
+    </Grid>
+</Window>

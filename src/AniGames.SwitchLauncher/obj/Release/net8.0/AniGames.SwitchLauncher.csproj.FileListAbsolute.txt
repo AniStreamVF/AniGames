@@ -1,0 +1,14 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\bin\Release\net8.0\AniGames.SwitchLauncher.exe
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\bin\Release\net8.0\AniGames.SwitchLauncher.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\bin\Release\net8.0\AniGames.SwitchLauncher.runtimeconfig.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\bin\Release\net8.0\AniGames.SwitchLauncher.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\bin\Release\net8.0\AniGames.SwitchLauncher.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\refint\AniGames.SwitchLauncher.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\AniGames.SwitchLauncher.genruntimeconfig.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.SwitchLauncher\obj\Release\net8.0\ref\AniGames.SwitchLauncher.dll

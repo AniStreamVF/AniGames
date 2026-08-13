@@ -1,0 +1,136 @@
+<UserControl x:Class="AniGames.App.Controls.AniGameTile"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:svc="clr-namespace:AniGames.App.Services"
+             x:Name="Root">
+
+    <Button svc:FocusService.IsFocusable="True"
+            BorderThickness="0" Padding="0" Background="Transparent"
+            HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+            RenderTransformOrigin="0.5,0.5"
+            ClipToBounds="False"
+            Click="OnTileClick">
+        <Button.Template>
+            <ControlTemplate TargetType="Button">
+                <Grid RenderTransformOrigin="0.5,0.5">
+                    <Grid.RenderTransform>
+                        <ScaleTransform x:Name="Scale" />
+                    </Grid.RenderTransform>
+
+                    <!-- Halo de sélection (derrière la tuile) — annelé en 2 couches, zéro effet GPU permanent -->
+                    <Border x:Name="HaloOuter" CornerRadius="26" Margin="-18"
+                            Opacity="0" IsHitTestVisible="False"
+                            BorderBrush="#66FFFFFF" BorderThickness="4" />
+                    <Border x:Name="SelectedGlow" CornerRadius="22" Margin="-9"
+                            Opacity="0" IsHitTestVisible="False"
+                            BorderBrush="{StaticResource AccentBrush}" BorderThickness="3" />
+
+                    <!-- Tuile : cover + dégradé + titre + format -->
+                    <Border x:Name="Card" CornerRadius="20" ClipToBounds="True"
+                            Background="#1E1E1E" BorderBrush="#2E2E2E" BorderThickness="1.5">
+                        <Grid>
+                            <Image Source="{Binding Cover}" Stretch="UniformToFill" />
+                            <!-- Dégradé bas pour lisibilité du titre -->
+                            <Border>
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0.5" EndPoint="0,1">
+                                        <GradientStop Color="#00000000" Offset="0" />
+                                        <GradientStop Color="#F0000000" Offset="1" />
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                            </Border>
+                            <!-- Badge plateforme -->
+                            <Border VerticalAlignment="Top" HorizontalAlignment="Left"
+                                    Margin="14,14,0,0" Background="#D9000000"
+                                    CornerRadius="8" Padding="12,5" BorderBrush="#33FFFFFF" BorderThickness="1">
+                                <TextBlock Text="{Binding PlatformShort}" FontSize="14"
+                                           FontWeight="Bold" Foreground="White" />
+                            </Border>
+                            <!-- Titre -->
+                            <StackPanel VerticalAlignment="Bottom" Margin="18,0,18,16">
+                                <TextBlock Text="{Binding Title}" FontSize="20" FontWeight="SemiBold"
+                                           Foreground="White" TextTrimming="CharacterEllipsis"
+                                           TextWrapping="NoWrap" MaxHeight="48" />
+                                <TextBlock Text="{Binding Genre}" FontSize="14"
+                                           Foreground="#BBBBBB" Margin="0,5,0,0"
+                                           TextTrimming="CharacterEllipsis" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                </Grid>
+                <ControlTemplate.Triggers>
+                    <!-- Focus clavier : zoom + halo puissant (état roi console) -->
+                    <Trigger Property="IsKeyboardFocused" Value="True">
+                        <Setter TargetName="SelectedGlow" Property="Opacity" Value="1" />
+                        <Setter TargetName="HaloOuter" Property="Opacity" Value="0.8" />
+                        <Setter TargetName="Card" Property="BorderBrush" Value="{StaticResource AccentBrush}" />
+                        <Trigger.EnterActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="1.06" Duration="0:0:0.16">
+                                        <DoubleAnimation.EasingFunction>
+                                            <QuinticEase EasingMode="EaseOut" />
+                                        </DoubleAnimation.EasingFunction>
+                                    </DoubleAnimation>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="1.06" Duration="0:0:0.16">
+                                        <DoubleAnimation.EasingFunction>
+                                            <QuinticEase EasingMode="EaseOut" />
+                                        </DoubleAnimation.EasingFunction>
+                                    </DoubleAnimation>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.EnterActions>
+                        <Trigger.ExitActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="1" Duration="0:0:0.16" />
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="1" Duration="0:0:0.16" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.ExitActions>
+                    </Trigger>
+                    <!-- Hover souris (repli) : léger zoom -->
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter TargetName="HaloOuter" Property="Opacity" Value="0.35" />
+                        <Trigger.EnterActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="1.03" Duration="0:0:0.14" />
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="1.03" Duration="0:0:0.14" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.EnterActions>
+                        <Trigger.ExitActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="1" Duration="0:0:0.14" />
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="1" Duration="0:0:0.14" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.ExitActions>
+                    </Trigger>
+                    <Trigger Property="IsPressed" Value="True">
+                        <Trigger.EnterActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="0.97" Duration="0:0:0.08" />
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="0.97" Duration="0:0:0.08" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.EnterActions>
+                    </Trigger>
+                </ControlTemplate.Triggers>
+            </ControlTemplate>
+        </Button.Template>
+    </Button>
+</UserControl>

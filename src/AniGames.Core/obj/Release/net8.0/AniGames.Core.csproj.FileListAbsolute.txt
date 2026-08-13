@@ -1,0 +1,24 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\bin\Release\net8.0\AniGames.Core.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\bin\Release\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\bin\Release\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\refint\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Core\obj\Release\net8.0\ref\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\bin\Release\net8.0\AniGames.Core.deps.json
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\bin\Release\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\bin\Release\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\refint\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Core\obj\Release\net8.0\ref\AniGames.Core.dll

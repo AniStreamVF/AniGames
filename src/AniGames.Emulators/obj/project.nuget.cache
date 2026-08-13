@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TsdZ07ODrWE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mouns\\Documents\\AniGames - Copie\\src\\AniGames.Emulators\\AniGames.Emulators.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mouns\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+  ],
+  "logs": []
+}

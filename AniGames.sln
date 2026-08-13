@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E743D528-73B9-4FF0-8050-E82A76DB71C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.Core", "src\AniGames.Core\AniGames.Core.csproj", "{63D68DA8-7BAD-4EC2-AA70-3AB730F0E7A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.Data", "src\AniGames.Data\AniGames.Data.csproj", "{748B27B5-0B82-40BA-904C-E8B875FB7626}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.Emulators", "src\AniGames.Emulators\AniGames.Emulators.csproj", "{B974AD7D-2F84-48AA-BAB4-85E348A1F664}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.App", "src\AniGames.App\AniGames.App.csproj", "{C3C2B8A2-C522-49AC-80F7-8BE11BA51A71}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.WiiU", "src\AniGames.WiiU\AniGames.WiiU.csproj", "{D5E8F1A3-4B2C-4E7D-9A3E-1F8B6C9D4E5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.Switch", "src\AniGames.Switch\AniGames.Switch.csproj", "{A7F9B2C3-5D8E-4F1A-8B6C-2E9D7A4F3B1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGames.Downloader", "src\AniGames.Downloader\AniGames.Downloader.csproj", "{F2E4D8A1-7C9B-4E3F-9D8A-5B6E2F1C7D4A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63D68DA8-7BAD-4EC2-AA70-3AB730F0E7A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63D68DA8-7BAD-4EC2-AA70-3AB730F0E7A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63D68DA8-7BAD-4EC2-AA70-3AB730F0E7A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63D68DA8-7BAD-4EC2-AA70-3AB730F0E7A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{748B27B5-0B82-40BA-904C-E8B875FB7626}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{748B27B5-0B82-40BA-904C-E8B875FB7626}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{748B27B5-0B82-40BA-904C-E8B875FB7626}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{748B27B5-0B82-40BA-904C-E8B875FB7626}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B974AD7D-2F84-48AA-BAB4-85E348A1F664}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B974AD7D-2F84-48AA-BAB4-85E348A1F664}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B974AD7D-2F84-48AA-BAB4-85E348A1F664}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B974AD7D-2F84-48AA-BAB4-85E348A1F664}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3C2B8A2-C522-49AC-80F7-8BE11BA51A71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3C2B8A2-C522-49AC-80F7-8BE11BA51A71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3C2B8A2-C522-49AC-80F7-8BE11BA51A71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3C2B8A2-C522-49AC-80F7-8BE11BA51A71}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5E8F1A3-4B2C-4E7D-9A3E-1F8B6C9D4E5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5E8F1A3-4B2C-4E7D-9A3E-1F8B6C9D4E5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5E8F1A3-4B2C-4E7D-9A3E-1F8B6C9D4E5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5E8F1A3-4B2C-4E7D-9A3E-1F8B6C9D4E5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7F9B2C3-5D8E-4F1A-8B6C-2E9D7A4F3B1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7F9B2C3-5D8E-4F1A-8B6C-2E9D7A4F3B1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7F9B2C3-5D8E-4F1A-8B6C-2E9D7A4F3B1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7F9B2C3-5D8E-4F1A-8B6C-2E9D7A4F3B1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2E4D8A1-7C9B-4E3F-9D8A-5B6E2F1C7D4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2E4D8A1-7C9B-4E3F-9D8A-5B6E2F1C7D4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2E4D8A1-7C9B-4E3F-9D8A-5B6E2F1C7D4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2E4D8A1-7C9B-4E3F-9D8A-5B6E2F1C7D4A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{63D68DA8-7BAD-4EC2-AA70-3AB730F0E7A8} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+		{748B27B5-0B82-40BA-904C-E8B875FB7626} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+		{B974AD7D-2F84-48AA-BAB4-85E348A1F664} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+		{C3C2B8A2-C522-49AC-80F7-8BE11BA51A71} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+		{D5E8F1A3-4B2C-4E7D-9A3E-1F8B6C9D4E5F} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+		{A7F9B2C3-5D8E-4F1A-8B6C-2E9D7A4F3B1E} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+		{F2E4D8A1-7C9B-4E3F-9D8A-5B6E2F1C7D4A} = {E743D528-73B9-4FF0-8050-E82A76DB71C7}
+	EndGlobalSection
+EndGlobal

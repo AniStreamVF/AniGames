@@ -1,0 +1,97 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AniGames.Core\AniGames.Core.csproj" />
+  </ItemGroup>
+
+  <!-- BizHawk emulator cores (built from source, MPL 2.0 / GPL 2.0+) -->
+  <ItemGroup>
+    <Reference Include="BizHawk.Emulation.Common">
+      <HintPath>..\..\lib\BizHawk\BizHawk.Emulation.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="BizHawk.Emulation.Cores">
+      <HintPath>..\..\lib\BizHawk\BizHawk.Emulation.Cores.dll</HintPath>
+    </Reference>
+    <Reference Include="BizHawk.Common">
+      <HintPath>..\..\lib\BizHawk\BizHawk.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="BizHawk.Emulation.DiscSystem">
+      <HintPath>..\..\lib\BizHawk\BizHawk.Emulation.DiscSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="BizHawk.BizInvoke">
+      <HintPath>..\..\lib\BizHawk\BizHawk.BizInvoke.dll</HintPath>
+    </Reference>
+    <Reference Include="ISOParser">
+      <HintPath>..\..\lib\BizHawk\ISOParser.dll</HintPath>
+    </Reference>
+    <Reference Include="Virtu">
+      <HintPath>..\..\lib\BizHawk\Virtu.dll</HintPath>
+    </Reference>
+    <Reference Include="SDL2-CS">
+      <HintPath>..\..\lib\BizHawk\SDL2-CS.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.FlatBuffers">
+      <HintPath>..\..\lib\BizHawk\Google.FlatBuffers.dll</HintPath>
+    </Reference>
+    <Reference Include="FlatBuffers.GenOutput">
+      <HintPath>..\..\lib\BizHawk\FlatBuffers.GenOutput.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Ryujinx emulator core (built from source licensed under MIT, source in lib/ryujinx-src) -->
+  <ItemGroup>
+    <Reference Include="ARMeilleure"><HintPath>..\..\lib\Ryujinx\ARMeilleure.dll</HintPath></Reference>
+    <Reference Include="CommandLine"><HintPath>..\..\lib\Ryujinx\CommandLine.dll</HintPath></Reference>
+    <Reference Include="Concentus"><HintPath>..\..\lib\Ryujinx\Concentus.dll</HintPath></Reference>
+    <Reference Include="LibHac"><HintPath>..\..\lib\Ryujinx\LibHac.dll</HintPath></Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream"><HintPath>..\..\lib\Ryujinx\Microsoft.IO.RecyclableMemoryStream.dll</HintPath></Reference>
+    <Reference Include="MsgPack"><HintPath>..\..\lib\Ryujinx\MsgPack.dll</HintPath></Reference>
+    <Reference Include="NetCoreServer"><HintPath>..\..\lib\Ryujinx\NetCoreServer.dll</HintPath></Reference>
+    <Reference Include="OpenTK.Core"><HintPath>..\..\lib\Ryujinx\OpenTK.Core.dll</HintPath></Reference>
+    <Reference Include="OpenTK.Graphics"><HintPath>..\..\lib\Ryujinx\OpenTK.Graphics.dll</HintPath></Reference>
+    <Reference Include="OpenTK.Mathematics"><HintPath>..\..\lib\Ryujinx\OpenTK.Mathematics.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Audio"><HintPath>..\..\lib\Ryujinx\Ryujinx.Audio.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Common"><HintPath>..\..\lib\Ryujinx\Ryujinx.Common.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Cpu"><HintPath>..\..\lib\Ryujinx\Ryujinx.Cpu.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Device"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Device.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.GAL"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.GAL.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Gpu"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Gpu.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Host1x"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Host1x.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Nvdec"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Nvdec.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Nvdec.FFmpeg"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Nvdec.FFmpeg.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Nvdec.Vp9"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Nvdec.Vp9.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.OpenGL"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.OpenGL.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Shader"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Shader.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Texture"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Texture.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Vic"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Vic.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Video"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Video.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Graphics.Vulkan"><HintPath>..\..\lib\Ryujinx\Ryujinx.Graphics.Vulkan.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.HLE"><HintPath>..\..\lib\Ryujinx\Ryujinx.HLE.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Horizon"><HintPath>..\..\lib\Ryujinx\Ryujinx.Horizon.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Horizon.Common"><HintPath>..\..\lib\Ryujinx\Ryujinx.Horizon.Common.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Input"><HintPath>..\..\lib\Ryujinx\Ryujinx.Input.dll</HintPath></Reference>
+    <Reference Include="Ryujinx.Memory"><HintPath>..\..\lib\Ryujinx\Ryujinx.Memory.dll</HintPath></Reference>
+    <Reference Include="shaderc.net"><HintPath>..\..\lib\Ryujinx\shaderc.net.dll</HintPath></Reference>
+    <Reference Include="Silk.NET.Core"><HintPath>..\..\lib\Ryujinx\Silk.NET.Core.dll</HintPath></Reference>
+    <Reference Include="Silk.NET.Vulkan"><HintPath>..\..\lib\Ryujinx\Silk.NET.Vulkan.dll</HintPath></Reference>
+    <Reference Include="Silk.NET.Vulkan.Extensions.EXT"><HintPath>..\..\lib\Ryujinx\Silk.NET.Vulkan.Extensions.EXT.dll</HintPath></Reference>
+    <Reference Include="Silk.NET.Vulkan.Extensions.KHR"><HintPath>..\..\lib\Ryujinx\Silk.NET.Vulkan.Extensions.KHR.dll</HintPath></Reference>
+    <Reference Include="Spv.Generator"><HintPath>..\..\lib\Ryujinx\Spv.Generator.dll</HintPath></Reference>
+  </ItemGroup>
+
+  <!-- SDL2 natif pour le cœur Ryujinx (contexte OpenGL caché) -->
+  <ItemGroup>
+    <Content Include="..\..\lib\Ryujinx\runtimes\win-x64\native\SDL2.dll">
+      <Link>SDL2.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,5 @@
+C:\Users\Mouns\Documents\AniGames\build\Release\AniGames.SwitchLauncher.exe
+C:\Users\Mouns\Documents\AniGames\build\Release\AniGames.SwitchLauncher.dll
+C:\Users\Mouns\Documents\AniGames\build\Release\AniGames.SwitchLauncher.deps.json
+C:\Users\Mouns\Documents\AniGames\build\Release\AniGames.SwitchLauncher.runtimeconfig.json
+C:\Users\Mouns\Documents\AniGames\build\Release\AniGames.SwitchLauncher.pdb

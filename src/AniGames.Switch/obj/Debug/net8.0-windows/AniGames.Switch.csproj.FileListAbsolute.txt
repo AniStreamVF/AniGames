@@ -1,0 +1,34 @@
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Switch.deps.json
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Switch.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Downloader.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.4DE89659.Up2Date
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\refint\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.pdb
+C:\Users\Mouns\Documents\AniGames\src\AniGames.Switch\obj\Debug\net8.0-windows\ref\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Switch.deps.json
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Switch.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Core.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Downloader.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Downloader.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\bin\Debug\net8.0-windows\AniGames.Core.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.csproj.AssemblyReference.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.AssemblyInfoInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.AssemblyInfo.cs
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.csproj.CoreCompileInputs.cache
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.4DE89659.Up2Date
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\refint\AniGames.Switch.dll
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\AniGames.Switch.pdb
+C:\Users\Mouns\Documents\AniGames - Copie\src\AniGames.Switch\obj\Debug\net8.0-windows\ref\AniGames.Switch.dll

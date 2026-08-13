@@ -1,0 +1,12 @@
+{
+  "prompt": "yo",
+  "outcome": "completed",
+  "summary": "Task completed • no file changes • Checks not run",
+  "completedAt": "2026-08-10T11:04:14.291Z",
+  "branch": null,
+  "gitAvailable": false,
+  "hasChanges": false,
+  "canCommit": false,
+  "changedFiles": [],
+  "checks": []
+}

@@ -1,0 +1,219 @@
+﻿<UserControl x:Class="AniGames.App.Controls.AniSettingRow"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:svc="clr-namespace:AniGames.App.Services"
+             x:Name="Root">
+
+    <Button x:Name="LineButton" svc:FocusService.IsFocusable="True"
+            svc:FocusService.Adjustable="{Binding IsSlider}"
+            Background="Transparent" BorderThickness="0" Padding="0"
+            HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+            MinHeight="96"
+            Command="{Binding PressCommand}">
+        <Button.Template>
+            <ControlTemplate TargetType="Button">
+                <Border x:Name="Row" RenderTransformOrigin="0.5,0.5" CornerRadius="14"
+                        Background="Transparent" Padding="30,22">
+                    <Border.RenderTransform>
+                        <ScaleTransform x:Name="Scale" />
+                    </Border.RenderTransform>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <!-- Ligne principale : titre + contrôle -->
+                        <Grid Grid.Row="0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                                <TextBlock Text="{Binding Title}" FontSize="24" FontWeight="SemiBold"
+                                           Foreground="{StaticResource TextPrimaryBrush}" />
+                                <TextBlock Text="{Binding Subtitle}" FontSize="17"
+                                           Foreground="{StaticResource TextSecondaryBrush}" Margin="0,5,0,0"
+                                           TextWrapping="Wrap"
+                                           Visibility="{Binding HasSubtitle, Converter={StaticResource BoolToVis}}" />
+                            </StackPanel>
+
+                            <Grid Grid.Column="1" VerticalAlignment="Center" Margin="28,0,0,0">
+
+                                <!-- Toggle -->
+                                <ToggleButton Style="{StaticResource AniToggle}"
+                                              IsChecked="{Binding IsOn, Mode=TwoWay}"
+                                              Visibility="{Binding IsToggle, Converter={StaticResource BoolToVis}}"
+                                              Width="72" Height="40" />
+
+                                <!-- Slider -->
+                                <Grid Width="330" Visibility="{Binding IsSlider, Converter={StaticResource BoolToVis}}">
+                                    <StackPanel>
+                                        <Slider Style="{StaticResource AniSlider}"
+                                                Minimum="{Binding Min}" Maximum="{Binding Max}"
+                                                Value="{Binding Value, Mode=TwoWay}"
+                                                TickFrequency="{Binding Step}"
+                                                Height="40" />
+                                        <TextBlock Text="{Binding ValueLabel}" FontSize="15"
+                                                   Foreground="{StaticResource TextSecondaryBrush}"
+                                                   HorizontalAlignment="Center" Margin="0,2,0,0"
+                                                   Visibility="{Binding HasSubtitle, Converter={StaticResource InvBoolToVis}}" />
+                                    </StackPanel>
+                                </Grid>
+
+                                <!-- Sélecteur (valeur + chevron) -->
+                                <Border x:Name="SelectorValue" CornerRadius="12"
+                                        Background="{StaticResource SurfaceSelectedBrush}"
+                                        BorderBrush="{StaticResource BorderBrushColor}" BorderThickness="1.5"
+                                        Padding="22,12" MinWidth="220"
+                                        Visibility="{Binding IsSelector, Converter={StaticResource BoolToVis}}">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Grid.Column="0" Text="{Binding ValueLabel}" FontSize="19" FontWeight="SemiBold"
+                                                   Foreground="{StaticResource TextPrimaryBrush}" VerticalAlignment="Center"
+                                                   TextTrimming="CharacterEllipsis"/>
+                                        <TextBlock Grid.Column="1" Text="&#xE76C;" FontFamily="{StaticResource Mdl2}" FontSize="16"
+                                                   Foreground="{StaticResource TextSecondaryBrush}" VerticalAlignment="Center" Margin="14,0,0,0"/>
+                                    </Grid>
+                                </Border>
+
+                                <!-- Bouton action (chevron) -->
+                                <TextBlock Text="&#xE76C;" FontFamily="{StaticResource Mdl2}" FontSize="18"
+                                           Foreground="{StaticResource TextSecondaryBrush}" Margin="10,0,0,0"
+                                           Visibility="{Binding IsPress, Converter={StaticResource BoolToVis}}" />
+
+                                <!-- Liste d'appareils (Wi-Fi, Bluetooth...) -->
+                                <Grid MinWidth="520" Visibility="{Binding IsDeviceList, Converter={StaticResource BoolToVis}}">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    <Button Grid.Row="0" Style="{StaticResource SwitchNavBtn}" Width="64" Height="56"
+                                            HorizontalAlignment="Right" Margin="0,0,0,10"
+                                            ToolTip="Actualiser la liste"
+                                            Command="{Binding RefreshListCommand}"
+                                            svc:FocusService.IsFocusable="True">
+                                        <TextBlock Text="&#xE72C;" FontFamily="{StaticResource Mdl2}" FontSize="22"
+                                                   Foreground="{StaticResource TextPrimaryBrush}" />
+                                    </Button>
+                                    <StackPanel Grid.Row="1" MaxHeight="360">
+                                        <ItemsControl ItemsSource="{Binding Devices}">
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate>
+                                                    <Border CornerRadius="12" Background="#12FFFFFF" Padding="18,12" Margin="0,6"
+                                                            MinHeight="64" BorderBrush="#22FFFFFF" BorderThickness="1">
+                                                        <Grid>
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="Auto" />
+                                                                <ColumnDefinition Width="*" />
+                                                                <ColumnDefinition Width="Auto" />
+                                                            </Grid.ColumnDefinitions>
+                                                            <TextBlock Grid.Column="0" Text="{Binding Glyph}"
+                                                                       FontFamily="{StaticResource Mdl2}" FontSize="26"
+                                                                       Foreground="{StaticResource TextPrimaryBrush}"
+                                                                       VerticalAlignment="Center" Margin="0,0,16,0" />
+                                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                                <TextBlock Text="{Binding Name}" FontSize="19" FontWeight="SemiBold"
+                                                                           Foreground="{StaticResource TextPrimaryBrush}"
+                                                                           TextTrimming="CharacterEllipsis" />
+                                                                <TextBlock Text="{Binding Type}" FontSize="15"
+                                                                           Foreground="{StaticResource TextSecondaryBrush}" Margin="0,2,0,0" />
+                                                            </StackPanel>
+                                                            <Button Grid.Column="2" Style="{StaticResource SwitchNavBtn}"
+                                                                    Width="150" Height="52"
+                                                                    Command="{Binding DataContext.AssociateCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                                    CommandParameter="{Binding}"
+                                                                    svc:FocusService.IsFocusable="True">
+                                                                <Border CornerRadius="26" Background="{StaticResource AccentBrush}" Padding="22,10">
+                                                                    <TextBlock Text="{Binding ActionLabel}" FontSize="16" FontWeight="Bold"
+                                                                               Foreground="{StaticResource OnAccentBrush}" />
+                                                                </Border>
+                                                            </Button>
+                                                        </Grid>
+                                                    </Border>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                    </StackPanel>
+                                </Grid>
+                            </Grid>
+                        </Grid>
+
+                        <!-- Sélecteur déplié : options directement dans la page (navigable manette) -->
+                        <Border Grid.Row="1" Margin="0,14,0,0" CornerRadius="14"
+                                Background="#161616" BorderBrush="#33FFFFFF" BorderThickness="1"
+                                Padding="8" MaxWidth="760" HorizontalAlignment="Left"
+                                Visibility="{Binding IsDropdownOpen, Converter={StaticResource BoolToVis}}">
+                            <ItemsControl ItemsSource="{Binding OptionsList}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button Margin="0,3"
+                                                Command="{Binding DataContext.SelectOptionCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                CommandParameter="{Binding}"
+                                                svc:FocusService.IsFocusable="True" Background="Transparent"
+                                                BorderThickness="0" Padding="0"
+                                                HorizontalContentAlignment="Stretch">
+                                            <Button.Template>
+                                                <ControlTemplate TargetType="Button">
+                                                    <Border x:Name="OptBg" CornerRadius="10" Padding="20,13" Background="Transparent">
+                                                        <TextBlock x:Name="OptLabel" Text="{Binding}" FontSize="18" FontWeight="SemiBold"
+                                                                   Foreground="{StaticResource TextPrimaryBrush}"/>
+                                                    </Border>
+                                                    <ControlTemplate.Triggers>
+                                                        <Trigger Property="IsKeyboardFocused" Value="True">
+                                                            <Setter TargetName="OptBg" Property="Background" Value="{StaticResource AccentBrush}" />
+                                                            <Setter TargetName="OptLabel" Property="Foreground" Value="{StaticResource OnAccentBrush}" />
+                                                            <Setter Property="RenderTransform">
+                                                                <Setter.Value>
+                                                                    <ScaleTransform ScaleX="1.03" ScaleY="1.03" />
+                                                                </Setter.Value>
+                                                            </Setter>
+                                                        </Trigger>
+                                                        <Trigger Property="IsMouseOver" Value="True">
+                                                            <Setter TargetName="OptBg" Property="Background" Value="#1AFFFFFF" />
+                                                        </Trigger>
+                                                    </ControlTemplate.Triggers>
+                                                </ControlTemplate>
+                                            </Button.Template>
+                                        </Button>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </Border>
+                    </Grid>
+                </Border>
+                <ControlTemplate.Triggers>
+                    <Trigger Property="IsKeyboardFocused" Value="True">
+                        <Setter TargetName="Row" Property="Background" Value="#14FFFFFF" />
+                        <Trigger.EnterActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="1.012" Duration="0:0:0.15" />
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="1.012" Duration="0:0:0.15" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.EnterActions>
+                        <Trigger.ExitActions>
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleX"
+                                                     To="1" Duration="0:0:0.15" />
+                                    <DoubleAnimation Storyboard.TargetName="Scale" Storyboard.TargetProperty="ScaleY"
+                                                     To="1" Duration="0:0:0.15" />
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </Trigger.ExitActions>
+                    </Trigger>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter TargetName="Row" Property="Background" Value="#0DFFFFFF" />
+                    </Trigger>
+                </ControlTemplate.Triggers>
+            </ControlTemplate>
+        </Button.Template>
+    </Button>
+</UserControl>

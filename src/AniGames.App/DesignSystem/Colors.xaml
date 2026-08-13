@@ -1,0 +1,81 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- ========================================== -->
+    <!-- THÈME SOMBRE MODERNE (Noir/Blanc/Gris)       -->
+    <!-- ========================================== -->
+
+    <!-- Couleurs de Base -->
+    <Color x:Key="BackgroundColor">#0D0D0D</Color>
+    <Color x:Key="SurfaceColor">#1C1C1C</Color>
+    <Color x:Key="SurfaceAltColor">#252525</Color>
+    <Color x:Key="SurfaceSelectedColor">#2E2E2E</Color>
+    <Color x:Key="TextPrimaryColor">#F2F2F2</Color>
+    <Color x:Key="TextSecondaryColor">#A0A0A0</Color>
+    <Color x:Key="AccentColor">#FFFFFF</Color>
+    <Color x:Key="Accent2Color">#E0E0E0</Color>
+    <Color x:Key="OnAccentColor">#000000</Color>
+    <Color x:Key="BorderColor">#333333</Color>
+
+    <!-- Fond Principal de l'Application -->
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}" />
+
+    <!-- Dégradé de fond (très subtil pour éviter l'aplat parfait) -->
+    <LinearGradientBrush x:Key="BackgroundGradientBrush" StartPoint="0.5,0" EndPoint="0.5,1">
+        <GradientStop Color="#1A1A1A" Offset="0.0" />
+        <GradientStop Color="#0D0D0D" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <!-- Vignette Brush pour MainWindow -->
+    <RadialGradientBrush x:Key="VignetteBrush" RadiusX="1.2" RadiusY="1.2" Center="0.5,0.5" GradientOrigin="0.5,0.5">
+        <GradientStop Color="#00000000" Offset="0" />
+        <GradientStop Color="#99000000" Offset="1" />
+    </RadialGradientBrush>
+
+    <!-- Surfaces (Cartes, modales, menus) -->
+    <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource SurfaceColor}" />
+    <SolidColorBrush x:Key="SurfaceAltBrush" Color="{StaticResource SurfaceAltColor}" />
+    <SolidColorBrush x:Key="SurfaceSelectedBrush" Color="{StaticResource SurfaceSelectedColor}" />
+
+    <!-- Couleur d'Accentuation (Le seul contraste "vif", ici Blanc pur) -->
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}" />
+    <SolidColorBrush x:Key="Accent2Brush" Color="{StaticResource Accent2Color}" />
+    <SolidColorBrush x:Key="OnAccentBrush" Color="{StaticResource OnAccentColor}" />
+
+    <!-- Accent lumineux (utilisé par Overlines, SectionEyebrow, toggle, cartes) -->
+    <SolidColorBrush x:Key="AccentBrightBrush" Color="{StaticResource AccentColor}" />
+
+    <!-- Textes -->
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="{StaticResource TextPrimaryColor}" />
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="{StaticResource TextSecondaryColor}" />
+
+    <!-- Bordures et Séparateurs -->
+    <SolidColorBrush x:Key="BorderBrushColor" Color="{StaticResource BorderColor}" />
+    
+    <!-- Transparences & Scrim -->
+    <SolidColorBrush x:Key="ScrimBrush" Color="#99000000" />
+    <SolidColorBrush x:Key="ScrimLightBrush" Color="#66000000" />
+    <SolidColorBrush x:Key="PanelScrimBrush" Color="#44000000" />
+    <SolidColorBrush x:Key="SurfaceHoverBrush" Color="#383838" />
+
+    <!-- Ombres -->
+    <DropShadowEffect x:Key="CardShadow"     Color="#000000" BlurRadius="28" ShadowDepth="8" Opacity="0.6" />
+    <DropShadowEffect x:Key="CardShadowSoft" Color="#000000" BlurRadius="16" ShadowDepth="3" Opacity="0.4" />
+
+    <!-- Halo de focus blanc -->
+    <DropShadowEffect x:Key="FocusGlow"       Color="#FFFFFF" BlurRadius="26" ShadowDepth="0" Opacity="0.4" />
+    <DropShadowEffect x:Key="FocusGlowStrong" Color="#FFFFFF" BlurRadius="40" ShadowDepth="0" Opacity="0.6" />
+
+    <Style x:Key="DefaultFocusVisual">
+        <Setter Property="Control.Template">
+            <Setter.Value>
+                <ControlTemplate>
+                    <Rectangle x:Name="R" RadiusX="14" RadiusY="14"
+                               Stroke="{StaticResource AccentBrush}"
+                               StrokeThickness="2" Margin="1" Opacity="0" />
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+</ResourceDictionary>

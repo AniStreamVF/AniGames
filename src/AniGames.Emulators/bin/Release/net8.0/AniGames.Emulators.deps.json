@@ -1,0 +1,871 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AniGames.Emulators/1.0.0": {
+        "dependencies": {
+          "AniGames.Core": "1.0.0",
+          "ARMeilleure": "1.0.0.0",
+          "BizHawk.BizInvoke": "1.0.0.0",
+          "BizHawk.Common": "1.0.0.0",
+          "BizHawk.Emulation.Common": "1.0.0.0",
+          "BizHawk.Emulation.Cores": "1.0.0.0",
+          "BizHawk.Emulation.DiscSystem": "1.0.0.0",
+          "CommandLine": "2.9.1.0",
+          "Concentus": "2.2.0.0",
+          "FlatBuffers.GenOutput": "1.0.0.0",
+          "Google.FlatBuffers": "1.0.0.0",
+          "ISOParser": "1.0.0.0",
+          "LibHac": "0.19.0.0",
+          "Microsoft.IO.RecyclableMemoryStream": "3.0.1.0",
+          "MsgPack": "1.0.0.0",
+          "NetCoreServer": "8.0.7.0",
+          "OpenTK.Core": "4.0.0.0",
+          "OpenTK.Graphics": "4.0.0.0",
+          "OpenTK.Mathematics": "4.0.0.0",
+          "Ryujinx.Audio": "1.0.0.0",
+          "Ryujinx.Common": "1.0.0.0",
+          "Ryujinx.Cpu": "1.0.0.0",
+          "Ryujinx.Graphics.Device": "1.0.0.0",
+          "Ryujinx.Graphics.GAL": "1.0.0.0",
+          "Ryujinx.Graphics.Gpu": "1.0.0.0",
+          "Ryujinx.Graphics.Host1x": "1.0.0.0",
+          "Ryujinx.Graphics.Nvdec": "1.0.0.0",
+          "Ryujinx.Graphics.Nvdec.FFmpeg": "1.0.0.0",
+          "Ryujinx.Graphics.Nvdec.Vp9": "1.0.0.0",
+          "Ryujinx.Graphics.OpenGL": "1.0.0.0",
+          "Ryujinx.Graphics.Shader": "1.0.0.0",
+          "Ryujinx.Graphics.Texture": "1.0.0.0",
+          "Ryujinx.Graphics.Vic": "1.0.0.0",
+          "Ryujinx.Graphics.Video": "1.0.0.0",
+          "Ryujinx.Graphics.Vulkan": "1.0.0.0",
+          "Ryujinx.HLE": "1.0.0.0",
+          "Ryujinx.Horizon.Common": "1.0.0.0",
+          "Ryujinx.Horizon": "1.0.0.0",
+          "Ryujinx.Input": "1.0.0.0",
+          "Ryujinx.Memory": "1.0.0.0",
+          "SDL2-CS": "0.0.0.0",
+          "shaderc.net": "0.1.0.0",
+          "Silk.NET.Core": "2.21.0.0",
+          "Silk.NET.Vulkan": "2.21.0.0",
+          "Silk.NET.Vulkan.Extensions.EXT": "2.21.0.0",
+          "Silk.NET.Vulkan.Extensions.KHR": "2.21.0.0",
+          "Spv.Generator": "1.0.0.0",
+          "Virtu": "1.0.0.0"
+        },
+        "runtime": {
+          "AniGames.Emulators.dll": {}
+        }
+      },
+      "CommunityToolkit.Mvvm/8.4.2": {
+        "runtime": {
+          "lib/net8.0/CommunityToolkit.Mvvm.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.2.1"
+          }
+        }
+      },
+      "AniGames.Core/1.0.0": {
+        "dependencies": {
+          "CommunityToolkit.Mvvm": "8.4.2"
+        },
+        "runtime": {
+          "AniGames.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ARMeilleure/1.0.0.0": {
+        "runtime": {
+          "ARMeilleure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BizHawk.BizInvoke/1.0.0.0": {
+        "runtime": {
+          "BizHawk.BizInvoke.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BizHawk.Common/1.0.0.0": {
+        "runtime": {
+          "BizHawk.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BizHawk.Emulation.Common/1.0.0.0": {
+        "runtime": {
+          "BizHawk.Emulation.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BizHawk.Emulation.Cores/1.0.0.0": {
+        "runtime": {
+          "BizHawk.Emulation.Cores.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BizHawk.Emulation.DiscSystem/1.0.0.0": {
+        "runtime": {
+          "BizHawk.Emulation.DiscSystem.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CommandLine/2.9.1.0": {
+        "runtime": {
+          "CommandLine.dll": {
+            "assemblyVersion": "2.9.1.0",
+            "fileVersion": "2.9.1.0"
+          }
+        }
+      },
+      "Concentus/2.2.0.0": {
+        "runtime": {
+          "Concentus.dll": {
+            "assemblyVersion": "2.2.0.0",
+            "fileVersion": "2.2.0.0"
+          }
+        }
+      },
+      "FlatBuffers.GenOutput/1.0.0.0": {
+        "runtime": {
+          "FlatBuffers.GenOutput.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Google.FlatBuffers/1.0.0.0": {
+        "runtime": {
+          "Google.FlatBuffers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ISOParser/1.0.0.0": {
+        "runtime": {
+          "ISOParser.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LibHac/0.19.0.0": {
+        "runtime": {
+          "LibHac.dll": {
+            "assemblyVersion": "0.19.0.0",
+            "fileVersion": "0.19.0.0"
+          }
+        }
+      },
+      "Microsoft.IO.RecyclableMemoryStream/3.0.1.0": {
+        "runtime": {
+          "Microsoft.IO.RecyclableMemoryStream.dll": {
+            "assemblyVersion": "3.0.1.0",
+            "fileVersion": "3.0.1.0"
+          }
+        }
+      },
+      "MsgPack/1.0.0.0": {
+        "runtime": {
+          "MsgPack.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.228.0"
+          }
+        }
+      },
+      "NetCoreServer/8.0.7.0": {
+        "runtime": {
+          "NetCoreServer.dll": {
+            "assemblyVersion": "8.0.7.0",
+            "fileVersion": "8.0.7.0"
+          }
+        }
+      },
+      "OpenTK.Core/4.0.0.0": {
+        "runtime": {
+          "OpenTK.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Graphics/4.0.0.0": {
+        "runtime": {
+          "OpenTK.Graphics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Mathematics/4.0.0.0": {
+        "runtime": {
+          "OpenTK.Mathematics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Audio/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Audio.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Common/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Cpu/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Cpu.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Device/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Device.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.GAL/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.GAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Gpu/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Gpu.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Host1x/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Host1x.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Nvdec/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Nvdec.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Nvdec.FFmpeg/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Nvdec.FFmpeg.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Nvdec.Vp9/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Nvdec.Vp9.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.OpenGL/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.OpenGL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Shader/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Shader.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Texture/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Texture.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Vic/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Vic.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Video/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Video.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Graphics.Vulkan/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Graphics.Vulkan.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.HLE/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.HLE.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Horizon.Common/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Horizon.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Horizon/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Horizon.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Input/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Input.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ryujinx.Memory/1.0.0.0": {
+        "runtime": {
+          "Ryujinx.Memory.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SDL2-CS/0.0.0.0": {
+        "runtime": {
+          "SDL2-CS.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "shaderc.net/0.1.0.0": {
+        "runtime": {
+          "shaderc.net.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      },
+      "Silk.NET.Core/2.21.0.0": {
+        "runtime": {
+          "Silk.NET.Core.dll": {
+            "assemblyVersion": "2.21.0.0",
+            "fileVersion": "2.21.0.0"
+          }
+        }
+      },
+      "Silk.NET.Vulkan/2.21.0.0": {
+        "runtime": {
+          "Silk.NET.Vulkan.dll": {
+            "assemblyVersion": "2.21.0.0",
+            "fileVersion": "2.21.0.0"
+          }
+        }
+      },
+      "Silk.NET.Vulkan.Extensions.EXT/2.21.0.0": {
+        "runtime": {
+          "Silk.NET.Vulkan.Extensions.EXT.dll": {
+            "assemblyVersion": "2.21.0.0",
+            "fileVersion": "2.21.0.0"
+          }
+        }
+      },
+      "Silk.NET.Vulkan.Extensions.KHR/2.21.0.0": {
+        "runtime": {
+          "Silk.NET.Vulkan.Extensions.KHR.dll": {
+            "assemblyVersion": "2.21.0.0",
+            "fileVersion": "2.21.0.0"
+          }
+        }
+      },
+      "Spv.Generator/1.0.0.0": {
+        "runtime": {
+          "Spv.Generator.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Virtu/1.0.0.0": {
+        "runtime": {
+          "Virtu.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.0.0": {
+        "runtime": {
+          "Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.3.27908"
+          }
+        }
+      },
+      "Microsoft.Bcl.HashCode/6.0.0.0": {
+        "runtime": {
+          "Microsoft.Bcl.HashCode.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.24.56208"
+          }
+        }
+      },
+      "Microsoft.Bcl.Numerics/10.0.0.1": {
+        "runtime": {
+          "Microsoft.Bcl.Numerics.dll": {
+            "assemblyVersion": "10.0.0.1",
+            "fileVersion": "10.0.125.57005"
+          }
+        }
+      },
+      "CommunityToolkit.HighPerformance/8.4.0.0": {
+        "runtime": {
+          "CommunityToolkit.HighPerformance.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.0.1"
+          }
+        }
+      },
+      "SkiaSharp/2.88.0.0": {
+        "runtime": {
+          "SkiaSharp.dll": {
+            "assemblyVersion": "2.88.0.0",
+            "fileVersion": "2.88.7.0"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Tokens/8.0.1.0": {
+        "runtime": {
+          "Microsoft.IdentityModel.Tokens.dll": {
+            "assemblyVersion": "8.0.1.0",
+            "fileVersion": "8.0.1.50722"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.JsonWebTokens/8.0.1.0": {
+        "runtime": {
+          "Microsoft.IdentityModel.JsonWebTokens.dll": {
+            "assemblyVersion": "8.0.1.0",
+            "fileVersion": "8.0.1.50722"
+          }
+        }
+      },
+      "System.IO.Hashing/8.0.0.0": {
+        "runtime": {
+          "System.IO.Hashing.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "Microsoft.DotNet.PlatformAbstractions/3.1.6.0": {
+        "runtime": {
+          "Microsoft.DotNet.PlatformAbstractions.dll": {
+            "assemblyVersion": "3.1.6.0",
+            "fileVersion": "3.100.620.31604"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/8.0.0.0": {
+        "runtime": {
+          "Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Logging/8.0.1.0": {
+        "runtime": {
+          "Microsoft.IdentityModel.Logging.dll": {
+            "assemblyVersion": "8.0.1.0",
+            "fileVersion": "8.0.1.50722"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/8.0.1.0": {
+        "runtime": {
+          "Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.0.1.0",
+            "fileVersion": "8.0.1.50722"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AniGames.Emulators/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CommunityToolkit.Mvvm/8.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WadCzGEc2U+3e20avRLng4qNtt4zoOGWrdUISqJWrHe3/FSnrYjuM5Sb4yQb09LhkBXrrI4Zt3dLKgRMbItsrg==",
+      "path": "communitytoolkit.mvvm/8.4.2",
+      "hashPath": "communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+    },
+    "AniGames.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ARMeilleure/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizHawk.BizInvoke/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizHawk.Common/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizHawk.Emulation.Common/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizHawk.Emulation.Cores/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizHawk.Emulation.DiscSystem/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CommandLine/2.9.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Concentus/2.2.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FlatBuffers.GenOutput/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Google.FlatBuffers/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ISOParser/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LibHac/0.19.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.IO.RecyclableMemoryStream/3.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MsgPack/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NetCoreServer/8.0.7.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OpenTK.Core/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OpenTK.Graphics/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OpenTK.Mathematics/4.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Audio/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Common/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Cpu/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Device/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.GAL/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Gpu/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Host1x/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Nvdec/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Nvdec.FFmpeg/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Nvdec.Vp9/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.OpenGL/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Shader/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Texture/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Vic/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Video/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Graphics.Vulkan/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.HLE/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Horizon.Common/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Horizon/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Input/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.Memory/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SDL2-CS/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "shaderc.net/0.1.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Silk.NET.Core/2.21.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Silk.NET.Vulkan/2.21.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Silk.NET.Vulkan.Extensions.EXT/2.21.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Silk.NET.Vulkan.Extensions.KHR/2.21.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Spv.Generator/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Virtu/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Newtonsoft.Json/13.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Bcl.HashCode/6.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Bcl.Numerics/10.0.0.1": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CommunityToolkit.HighPerformance/8.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SkiaSharp/2.88.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.IdentityModel.Tokens/8.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.IdentityModel.JsonWebTokens/8.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.IO.Hashing/8.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.PlatformAbstractions/3.1.6.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.DependencyModel/8.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.IdentityModel.Logging/8.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.IdentityModel.Abstractions/8.0.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
